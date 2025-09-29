@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1759165392 source:c:\users\marrie\desktop\aulas\programacaoestruturada\calculadora\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<locale.h>
+
